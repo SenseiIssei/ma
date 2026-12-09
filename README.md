@@ -103,6 +103,11 @@ A deck is a JSON file:
 
 Only `prompt` and `answer` are required. `example` has to contain the answer word for word, then you get gap exercises. In language decks an answer made of several space-separated parts becomes a sentence-building exercise. Bundled decks come as `deck-<id>.json` (German) and `deck-<id>.en.json` (English) with the same card ids; `python scripts/validate_decks.py` checks both. Community decks live in `gallery/`, pull requests welcome.
 
+## Support
+
+Ma is free, without ads, and stays that way. I build it after work. If it gave you
+a few calmer minutes, you can buy me a coffee on [Ko-fi](https://ko-fi.com/senseiissei).
+
 ## License
 
 MIT
